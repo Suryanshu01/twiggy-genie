@@ -1,0 +1,33 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "dev": "node --watch scripts/serve.js",
+    "test": "node --test tests/*.test.js",
+    "eval": "node scripts/eval.js",
+    "build": "node scripts/build.js",
+    "db:generate": "drizzle-kit generate",
+    "smoke": "node scripts/smoke.js",
+    "verify": "npm run build && npm test && npm run eval"
+  },
+  "dependencies": {
+    "@cfworker/json-schema": "4.2.0",
+    "@fontsource-variable/dm-sans": "6.0.0",
+    "@fontsource-variable/fraunces": "6.0.1",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "lucide": "1.96.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "drizzle-kit": "0.31.11",
+    "drizzle-orm": "0.45.4",
+    "esbuild": "0.28.2",
+    "prettier": "3.10.3"
+  }
+}

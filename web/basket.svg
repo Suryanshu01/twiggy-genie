@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 150" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="96" cy="132" rx="61" ry="6" fill="#fff0e1"/>
+<g stroke="#fb8e53" stroke-width="3">
+<path d="M32 46l-8-6m20-5-3-10m-16 36-10-2m140-15 6-8m-4 23 12-3"/>
+<path d="M55 53Q93 5 132 53" stroke="#b85d2d" stroke-width="6"/>
+<path d="M43 58l13 58q2 11 12 11h56q10 0 12-10l13-59z" fill="#ffdab6" stroke="#c16836"/>
+<path d="M45 60l4 15h96l3-15" fill="#ffbf83" stroke="none"/>
+<rect x="37" y="49" width="118" height="16" rx="7" fill="#ffebd4" stroke="#c16836"/>
+<path d="M60 57q38-65 74 0" stroke="#c16836" stroke-width="9"/>
+<path d="M60 57q38-65 74 0" stroke="#fff3dc" stroke-width="4"/>
+<path d="M62 81l6 30m63-30-6 30" stroke="#f7b073" stroke-width="5"/>
+<path d="M83 88v5m26-5v5m-19 6q6 9 12 0" stroke="#91471f" stroke-width="4"/>
+<path d="M75 100h6m31 0h6" stroke="#ff976e" stroke-width="5"/>
+</g>
+<g fill="#ffb248"><path d="M27 88q1 11 10 12-9 1-10 12-2-11-11-12 9-1 11-12M149 8q1 10 10 11-9 2-10 12-2-10-10-12 8-1 10-11M162 82q1 10 10 11-9 2-10 12-2-10-10-12 8-1 10-11"/></g></svg>

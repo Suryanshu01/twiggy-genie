@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Twiggy Genie · Food delivery</title>
+    <link rel="icon" type="image/svg+xml" href="/genie.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/ui.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <button class="wordmark" data-act="home" aria-label="Twiggy Genie home">
+        <img src="/genie.svg" alt="" />Twiggy<span>Genie</span>
+      </button>
+      <button id="location" data-act="prefs">
+        <i data-i="map"></i><span id="town">Bengaluru</span><i data-i="down"></i>
+      </button>
+      <div class="spacer"></div>
+      <button class="nav" data-act="orders" aria-label="Order history">
+        <i data-i="history"></i><span>Orders</span>
+      </button>
+      <button
+        class="nav"
+        data-act="sound"
+        id="sound"
+        aria-label="Read replies aloud"
+        title="Read replies aloud"
+      >
+        <i data-i="muted"></i>
+      </button>
+      <button class="profile" data-act="profile" aria-label="Account settings">
+        <i data-i="user"></i>
+      </button>
+      <button class="mobile" data-act="cart" aria-label="Open cart">
+        <i data-i="bag"></i><b id="badge">0</b>
+      </button>
+    </header>
+    <main>
+      <section class="workspace">
+        <div id="scroll">
+          <div id="welcome">
+            <img class="genie" src="/genie.svg" alt="" />
+            <h1>What are you <em>craving?</em></h1>
+            <p class="intro">Tell me what you feel like eating, and I’ll find your perfect match.</p>
+            <div class="suggestions" id="tiles"></div>
+            <div class="quick" id="quick"></div>
+          </div>
+          <div id="conversation" aria-live="polite" hidden></div>
+        </div>
+        <div class="bottom">
+          <button data-act="home" class="new" hidden><i data-i="plus"></i> New chat</button>
+          <form id="composer">
+            <textarea
+              rows="1"
+              maxlength="600"
+              placeholder="Ask Genie for a dish, cuisine or craving…"
+              aria-label="Message Genie"
+              id="input"
+            ></textarea
+            ><button
+              type="button"
+              class="mic"
+              data-act="mic"
+              aria-label="Speak your order"
+              title="Voice input"
+            >
+              <i data-i="mic"></i></button
+            ><button class="send" aria-label="Send message"><i data-i="up"></i></button>
+          </form>
+          <div class="secure">
+            <i data-i="shield"></i> You’ll always confirm before an order is placed.
+          </div>
+        </div>
+      </section>
+      <aside id="panel">
+        <div class="cartHead">
+          <i data-i="bag"></i>
+          <h2>Your cart</h2>
+          <b id="number">0</b
+          ><button class="close mobile" data-act="hidecart" aria-label="Close cart">
+            <i data-i="x"></i>
+          </button>
+        </div>
+        <div id="cart"></div>
+        <div id="preferences"></div>
+      </aside>
+    </main>
+    <dialog id="modal"></dialog>
+    <div role="status" id="toast" hidden></div>
+  </body>
+</html>

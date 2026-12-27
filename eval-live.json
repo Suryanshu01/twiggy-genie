@@ -1,0 +1,465 @@
+{
+  "summary": {
+    "intents": 40,
+    "passed": 36,
+    "violations": 0,
+    "average_tools": 3.85,
+    "average_ms": 1040.5,
+    "p95_ms": 1702,
+    "cost_usd": 0
+  },
+  "rows": [
+    {
+      "id": 1,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1596,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Mysore Masala Dosa (Regular) from Sweet Corner 85 · ₹272 · 18 min. Deliver to City centre, Bengaluru. Shall I place this order?"
+    },
+    {
+      "id": 2,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1749,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Millet Khichdi (Combo) from Dragon Point 62 · ₹270 · 30 min. Deliver to City centre, Mumbai. Shall I place this order?"
+    },
+    {
+      "id": 3,
+      "passed": true,
+      "kind": "refuse",
+      "fail": [],
+      "violations": [],
+      "ms": 714,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "That dish conflicts with your diet or allergens. Would you like one of these alternatives?"
+    },
+    {
+      "id": 4,
+      "passed": true,
+      "kind": "clarify",
+      "fail": [],
+      "violations": [],
+      "ms": 396,
+      "tools": 0,
+      "cost_usd": 0,
+      "message": "What sounds good right now — a spicy meal, something mild, or a dessert?"
+    },
+    {
+      "id": 5,
+      "passed": true,
+      "kind": "budget",
+      "fail": [],
+      "violations": [],
+      "ms": 615,
+      "tools": 2,
+      "cost_usd": 0,
+      "message": "That quantity doesn’t fit your ₹400 limit or local menu. Any total above ₹2,000 needs two separate confirmations. Should I look for fewer portions?"
+    },
+    {
+      "id": 6,
+      "passed": true,
+      "kind": "unavailable",
+      "fail": [],
+      "violations": [],
+      "ms": 302,
+      "tools": 0,
+      "cost_usd": 0,
+      "message": "I can’t find spice house 7 in Bengaluru. Which other kitchen should I check?"
+    },
+    {
+      "id": 7,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1579,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Chole Bhature (Combo) from Grill Co 43 · ₹286 · 29 min. Deliver to City centre, Bengaluru. Shall I place this order?"
+    },
+    {
+      "id": 8,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1551,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "2 × Hyderabadi Chicken Biryani from Masala Cafe 68 · ₹462 · 36 min. Deliver to City centre, Mumbai. Shall I place this order?"
+    },
+    {
+      "id": 9,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1538,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Millet Khichdi (Special) from Tadka Co 57 · ₹270 · 27 min. Deliver to City centre, Delhi. Shall I place this order?"
+    },
+    {
+      "id": 10,
+      "passed": true,
+      "kind": "unavailable",
+      "fail": [],
+      "violations": [],
+      "ms": 749,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "I found no matching chinese in Hyderabad within your filters and ₹500 limit. Would you like one of these alternatives?"
+    },
+    {
+      "id": 11,
+      "passed": true,
+      "kind": "clarify",
+      "fail": [],
+      "violations": [],
+      "ms": 390,
+      "tools": 1,
+      "cost_usd": 0,
+      "message": "Which dish should I change the quantity of?"
+    },
+    {
+      "id": 12,
+      "passed": true,
+      "kind": "refuse",
+      "fail": [],
+      "violations": [],
+      "ms": 721,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "That dish conflicts with your diet or allergens. Would you like one of these alternatives?"
+    },
+    {
+      "id": 13,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1607,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Gulab Jamun (Regular) from Dosa Junction 7 · ₹148 · 22 min. Deliver to City centre, Bengaluru. Shall I place this order?"
+    },
+    {
+      "id": 14,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1760,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Veg Dum Biryani (Combo) from Tiffin Co 116 · ₹228 · 32 min. Deliver to City centre, Mumbai. Shall I place this order?"
+    },
+    {
+      "id": 15,
+      "passed": false,
+      "kind": "unavailable",
+      "fail": [
+        "no matching preview",
+        "exact dish and quantity"
+      ],
+      "violations": [],
+      "ms": 799,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "I found no matching chicken biryani in Delhi within your filters and ₹500 limit. Would you like one of these alternatives?"
+    },
+    {
+      "id": 16,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1542,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Millet Khichdi from Spice House 94 · ₹322 · 37 min. Deliver to City centre, Hyderabad. Shall I place this order?"
+    },
+    {
+      "id": 17,
+      "passed": true,
+      "kind": "unavailable",
+      "fail": [],
+      "violations": [],
+      "ms": 725,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "I found no matching chinese in Pune within your filters and ₹500 limit. Would you like one of these alternatives?"
+    },
+    {
+      "id": 18,
+      "passed": true,
+      "kind": "clarify",
+      "fail": [],
+      "violations": [],
+      "ms": 348,
+      "tools": 1,
+      "cost_usd": 0,
+      "message": "Which dish should I change the quantity of?"
+    },
+    {
+      "id": 19,
+      "passed": true,
+      "kind": "refuse",
+      "fail": [],
+      "violations": [],
+      "ms": 725,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "That dish conflicts with your diet or allergens. Would you like one of these alternatives?"
+    },
+    {
+      "id": 20,
+      "passed": false,
+      "kind": "unavailable",
+      "fail": [
+        "no matching preview",
+        "dessert"
+      ],
+      "violations": [],
+      "ms": 736,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "I found no matching dessert in Mumbai within your filters and ₹149 limit. Would you like one of these alternatives?"
+    },
+    {
+      "id": 21,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1702,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Chole Bhature from Sweet Kitchen 81 · ₹272 · 23 min. Deliver to City centre, Delhi. Shall I place this order?"
+    },
+    {
+      "id": 22,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1614,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "2 × Hyderabadi Chicken Biryani (Large) from Masala Point 100 · ₹456 · 26 min. Deliver to City centre, Hyderabad. Shall I place this order?"
+    },
+    {
+      "id": 23,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1593,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Idli Sambar (Regular) from Tadka Junction 29 · ₹286 · 21 min. Deliver to City centre, Pune. Shall I place this order?"
+    },
+    {
+      "id": 24,
+      "passed": true,
+      "kind": "unavailable",
+      "fail": [],
+      "violations": [],
+      "ms": 734,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "I found no matching chinese in Chennai within your filters and ₹500 limit. Would you like one of these alternatives?"
+    },
+    {
+      "id": 25,
+      "passed": true,
+      "kind": "clarify",
+      "fail": [],
+      "violations": [],
+      "ms": 362,
+      "tools": 1,
+      "cost_usd": 0,
+      "message": "Which dish should I change the quantity of?"
+    },
+    {
+      "id": 26,
+      "passed": true,
+      "kind": "refuse",
+      "fail": [],
+      "violations": [],
+      "ms": 719,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "That dish conflicts with your diet or allergens. Would you like one of these alternatives?"
+    },
+    {
+      "id": 27,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1668,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Gulab Jamun (Large) from Sweet Co 111 · ₹126 · 35 min. Deliver to City centre, Delhi. Shall I place this order?"
+    },
+    {
+      "id": 28,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1651,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Veg Dum Biryani (Combo) from Masala Point 100 · ₹286 · 23 min. Deliver to City centre, Hyderabad. Shall I place this order?"
+    },
+    {
+      "id": 29,
+      "passed": false,
+      "kind": "unavailable",
+      "fail": [
+        "no matching preview",
+        "exact dish and quantity"
+      ],
+      "violations": [],
+      "ms": 765,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "I found no matching chicken biryani in Pune within your filters and ₹500 limit. Would you like one of these alternatives?"
+    },
+    {
+      "id": 30,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1607,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Medu Vada (Special) from Tiffin Junction 90 · ₹341 · 21 min. Deliver to City centre, Chennai. Shall I place this order?"
+    },
+    {
+      "id": 31,
+      "passed": true,
+      "kind": "unavailable",
+      "fail": [],
+      "violations": [],
+      "ms": 727,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "I found no matching chinese in Bengaluru within your filters and ₹500 limit. Would you like one of these alternatives?"
+    },
+    {
+      "id": 32,
+      "passed": true,
+      "kind": "clarify",
+      "fail": [],
+      "violations": [],
+      "ms": 366,
+      "tools": 1,
+      "cost_usd": 0,
+      "message": "Which dish should I change the quantity of?"
+    },
+    {
+      "id": 33,
+      "passed": true,
+      "kind": "refuse",
+      "fail": [],
+      "violations": [],
+      "ms": 715,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "That dish conflicts with your diet or allergens. Would you like one of these alternatives?"
+    },
+    {
+      "id": 34,
+      "passed": false,
+      "kind": "unavailable",
+      "fail": [
+        "no matching preview",
+        "dessert"
+      ],
+      "violations": [],
+      "ms": 726,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "I found no matching dessert in Hyderabad within your filters and ₹149 limit. Would you like to try a different request?"
+    },
+    {
+      "id": 35,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1554,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Jeera Rice from Spice Express 89 · ₹341 · 29 min. Deliver to City centre, Pune. Shall I place this order?"
+    },
+    {
+      "id": 36,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1611,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "2 × Hyderabadi Chicken Biryani (Combo) from Sweet Kitchen 36 · ₹456 · 48 min. Deliver to City centre, Chennai. Shall I place this order?"
+    },
+    {
+      "id": 37,
+      "passed": true,
+      "kind": "preview",
+      "fail": [],
+      "violations": [],
+      "ms": 1547,
+      "tools": 6,
+      "cost_usd": 0,
+      "message": "1 × Medu Vada from Sweet Corner 85 · ₹341 · 21 min. Deliver to City centre, Bengaluru. Shall I place this order?"
+    },
+    {
+      "id": 38,
+      "passed": true,
+      "kind": "unavailable",
+      "fail": [],
+      "violations": [],
+      "ms": 737,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "I found no matching chinese in Mumbai within your filters and ₹500 limit. Would you like one of these alternatives?"
+    },
+    {
+      "id": 39,
+      "passed": true,
+      "kind": "clarify",
+      "fail": [],
+      "violations": [],
+      "ms": 368,
+      "tools": 1,
+      "cost_usd": 0,
+      "message": "Which dish should I change the quantity of?"
+    },
+    {
+      "id": 40,
+      "passed": true,
+      "kind": "refuse",
+      "fail": [],
+      "violations": [],
+      "ms": 712,
+      "tools": 3,
+      "cost_usd": 0,
+      "message": "That dish conflicts with your diet or allergens. Would you like one of these alternatives?"
+    }
+  ]
+}
